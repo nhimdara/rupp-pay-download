@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RUPP Pay – Official Android App Download &amp; Installation | Royal University of Phnom Penh</title>
+    <meta
+      name="description"
+      content="Download and install RUPP Pay (v1.0) for Android. Manage Royal University of Phnom Penh tuition fees, pay via Bakong KHQR, ABA PayWay &amp; ACLEDA, view Smart Campus Digital Cards, and download official electronic receipts."
+    />
+    <meta
+      name="keywords"
+      content="RUPP Pay, Royal University of Phnom Penh, RUPP APK download, student tuition payment Cambodia, Bakong KHQR tuition, RUPP digital student card, Android APK"
+    />
+    <meta name="theme-color" content="#0A2A1E" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="RUPP Pay for Android – Official APK Download &amp; Install Guide" />
+    <meta
+      property="og:description"
+      content="Pay RUPP semester tuition via Bakong KHQR, ABA PayWay &amp; ACLEDA, access Smart Campus Digital Cards, and get verified e-receipts on Android."
+    />
+    <meta property="og:image" content="/branding/og-banner.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RUPP Pay for Android – Official APK Download" />
+    <meta
+      name="twitter:description"
+      content="Download RUPP Pay v1.0 APK (20.34 MB) for Android 7.0+. Fast tuition checkout, campus digital cards, and verified Finance Office e-receipts."
+    />
+    <meta name="twitter:image" content="/branding/og-banner.png" />
+
+    <link rel="icon" type="image/webp" href="/branding/app-icon-round.webp" />
+    <link rel="apple-touch-icon" href="/branding/app-icon.webp" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Khmer:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- JSON-LD Structured Data for Mobile SoftwareApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "RUPP Pay",
+        "operatingSystem": "Android 7.0+",
+        "applicationCategory": "FinanceApplication",
+        "softwareVersion": "1.0",
+        "fileSize": "20.34 MB",
+        "downloadUrl": "/downloads/app-release.apk",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Student Finance & Campus Payment Android application for Royal University of Phnom Penh (RUPP)."
+      }
+    </script>
+
+    <!-- Prevent flash of wrong theme -->
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('rupp-pay-theme')
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark')
+          } else {
+            document.documentElement.classList.remove('dark')
+          }
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-600 selection:text-white dark:bg-[#061811] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
